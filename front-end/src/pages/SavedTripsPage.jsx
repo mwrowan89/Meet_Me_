@@ -73,7 +73,7 @@ const SavedTripsPage = () => {
               <Card.Img
                 variant="top"
                 className="saved-card-image"
-                src={`https://maps.googleapis.com/maps/api/place/photo?maxwidth=${maxWidth}&maxheight=${maxHeight}&photoreference=${trip.photoReference}&key=${process.env.REACT_APP_GOOGLE_MAPS_API_KEY}`}
+                src={`https://maps.googleapis.com/maps/api/place/photo?maxwidth=${maxWidth}&maxheight=${maxHeight}&photoreference=${trip.photoReference}&key=${import.meta.env.VITE_GOOGLE_MAPS_API_KEY}`}
               />
               <Card.Body>
                 <Card.Title>
