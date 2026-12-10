@@ -46,7 +46,7 @@ const TripsPage = () => {
       const fetchGeocode = async () => {
         const geocodeUrl = `https://maps.googleapis.com/maps/api/geocode/json?address=${encodeURIComponent(
           `${trip.destinationCity}`
-        )}&key=${process.env.REACT_APP_GOOGLE_MAPS_API_KEY}`;
+        )}&key=${import.meta.env.VITE_GOOGLE_MAPS_API_KEY}`;
         try {
           const response = await fetch(geocodeUrl);
           const data = await response.json();
@@ -186,7 +186,7 @@ const TripsPage = () => {
               {photoUrl ? (
                 <img
                   id="trip-photo"
-                  src={`https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photoreference=${trip.photoReference}&key=${process.env.REACT_APP_GOOGLE_MAPS_API_KEY}`}
+                  src={`https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photoreference=${trip.photoReference}&key=${import.meta.env.VITE_GOOGLE_MAPS_API_KEY}`}
                   alt={`${trip.destinationCity}`}
                 />
               ) : (

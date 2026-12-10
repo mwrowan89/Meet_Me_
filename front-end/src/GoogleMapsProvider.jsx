@@ -6,7 +6,7 @@ const libraries = ["places", "geometry", "drawing", "visualization"];
 const GoogleMapsProvider = ({ children }) => {
   return (
     <LoadScript
-      googleMapsApiKey={process.env.REACT_APP_GOOGLE_MAPS_API_KEY}
+      googleMapsApiKey={import.meta.env.VITE_GOOGLE_MAPS_API_KEY}
       libraries={libraries}
     >
       {children}

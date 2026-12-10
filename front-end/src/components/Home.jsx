@@ -40,7 +40,7 @@ const Home = () => {
     const geocodePromises = cities.map(async (city) => {
       const geocodeUrl = `https://maps.googleapis.com/maps/api/geocode/json?address=${encodeURIComponent(
         city
-      )}&key=${process.env.REACT_APP_GOOGLE_MAPS_API_KEY}`;
+      )}&key=${import.meta.env.VITE_GOOGLE_MAPS_API_KEY}`;
       try {
         const response = await fetch(geocodeUrl);
         const data = await response.json();
